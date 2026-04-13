@@ -91,7 +91,7 @@ class Form extends Component
     {
         $categories = HelpCategory::active()->ordered()->get();
 
-        return view('admin.livewire.help-articles.form', [
+        return view('livewire.admin.help-articles.form', [
             'categories' => $categories,
             'isEditing' => (bool) $this->article?->exists,
         ])->layout('admin.layouts.app', [

@@ -37,6 +37,6 @@ class DeletePermissionModal extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.permissions.modals.delete-permission-modal');
+        return view('livewire.admin.permissions.modals.delete-permission-modal');
     }
 }

@@ -201,7 +201,7 @@ class Form extends Component
         $categories = BlogCategory::active()->orderBy('name')->get();
         $tags = BlogTag::orderBy('name')->get();
 
-        return view('admin.livewire.blog.posts.form', [
+        return view('livewire.admin.blog.posts.form', [
             'categories' => $categories,
             'tags' => $tags,
             'isEditing' => (bool) $this->post,

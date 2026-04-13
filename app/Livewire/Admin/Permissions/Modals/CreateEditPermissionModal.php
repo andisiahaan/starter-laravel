@@ -62,7 +62,7 @@ class CreateEditPermissionModal extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.permissions.modals.create-edit-permission-modal', [
+        return view('livewire.admin.permissions.modals.create-edit-permission-modal', [
             'roles' => Role::orderBy('name')->get(),
         ]);
     }

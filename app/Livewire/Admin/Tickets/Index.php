@@ -62,7 +62,7 @@ class Index extends Component
             ->orderByDesc('created_at')
             ->paginate(15);
 
-        return view('admin.livewire.tickets.index', [
+        return view('livewire.admin.tickets.index', [
             'tickets' => $tickets,
             'statuses' => Ticket::statuses(),
             'priorities' => Ticket::priorities(),

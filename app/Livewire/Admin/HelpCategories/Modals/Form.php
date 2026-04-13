@@ -75,6 +75,6 @@ class Form extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.help-categories.modals.form');
+        return view('livewire.admin.help-categories.modals.form');
     }
 }

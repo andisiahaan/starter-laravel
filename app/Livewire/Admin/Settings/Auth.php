@@ -71,6 +71,6 @@ class Auth extends Component
 
     public function render()
     {
-        return view('admin.livewire.settings.auth');
+        return view('livewire.admin.settings.auth');
     }
 }

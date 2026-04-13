@@ -141,7 +141,7 @@ class Notifications extends Component
 
     public function render()
     {
-        return view('admin.livewire.settings.notifications', [
+        return view('livewire.admin.settings.notifications', [
             'channelEnums' => NotificationChannel::cases(),
             'categories' => NotificationType::getCategories(),
         ]);

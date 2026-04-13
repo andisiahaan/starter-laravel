@@ -89,7 +89,7 @@ class CreateEditNewsModal extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.news.modals.create-edit-news-modal', [
+        return view('livewire.admin.news.modals.create-edit-news-modal', [
             'types' => News::types(),
         ]);
     }

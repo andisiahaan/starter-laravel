@@ -35,7 +35,7 @@ class Index extends Component
             ->orderBy('name')
             ->paginate(15);
 
-        return view('admin.livewire.permissions.index', [
+        return view('livewire.admin.permissions.index', [
             'permissions' => $permissions,
         ])->layout('admin.layouts.app', ['title' => 'Manage Permissions']);
     }

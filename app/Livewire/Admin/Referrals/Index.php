@@ -36,7 +36,7 @@ class Index extends Component
             'total_referrers' => User::whereHas('referrals')->count(),
         ];
 
-        return view('admin.livewire.referrals.index', [
+        return view('livewire.admin.referrals.index', [
             'referrals' => $referrals,
             'stats' => $stats,
         ])->layout('admin.layouts.app', ['title' => 'Referral Users']);

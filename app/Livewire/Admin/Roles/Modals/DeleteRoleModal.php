@@ -43,6 +43,6 @@ class DeleteRoleModal extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.roles.modals.delete-role-modal');
+        return view('livewire.admin.roles.modals.delete-role-modal');
     }
 }

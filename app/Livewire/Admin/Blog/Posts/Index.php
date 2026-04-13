@@ -40,7 +40,7 @@ class Index extends Component
             ->orderByDesc('created_at')
             ->paginate(15);
 
-        return view('admin.livewire.blog.posts.index', [
+        return view('livewire.admin.blog.posts.index', [
             'posts' => $posts,
         ])->layout('admin.layouts.app')->title(__('blog.posts.title'));
     }

@@ -97,6 +97,6 @@ class CookieConsent extends Component
 
     public function render()
     {
-        return view('admin.livewire.settings.cookie-consent');
+        return view('livewire.admin.settings.cookie-consent');
     }
 }

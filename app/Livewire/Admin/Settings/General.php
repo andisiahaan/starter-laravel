@@ -77,7 +77,7 @@ class General extends Component
 
     public function render()
     {
-        return view('admin.livewire.settings.general', [
+        return view('livewire.admin.settings.general', [
             'languages' => \App\Services\LanguageService::getAvailableLanguages(),
         ]);
     }

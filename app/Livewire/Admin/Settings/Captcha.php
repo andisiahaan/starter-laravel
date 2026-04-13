@@ -57,6 +57,6 @@ class Captcha extends Component
 
     public function render()
     {
-        return view('admin.livewire.settings.captcha');
+        return view('livewire.admin.settings.captcha');
     }
 }

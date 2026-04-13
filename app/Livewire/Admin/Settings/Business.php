@@ -122,6 +122,6 @@ class Business extends Component
 
     public function render()
     {
-        return view('admin.livewire.settings.business');
+        return view('livewire.admin.settings.business');
     }
 }

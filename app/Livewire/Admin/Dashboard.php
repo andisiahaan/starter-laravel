@@ -66,7 +66,7 @@ class Dashboard extends Component
 
     public function render()
     {
-        return view('admin.livewire.dashboard', [
+        return view('livewire.admin.dashboard', [
             'stats' => $this->getStats(),
             'userChart' => $this->getUserChartData(),
             'recentUsers' => $this->getRecentUsers(),

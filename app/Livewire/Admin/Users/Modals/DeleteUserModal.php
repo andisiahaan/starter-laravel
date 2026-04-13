@@ -77,6 +77,6 @@ class DeleteUserModal extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.users.modals.delete-user-modal');
+        return view('livewire.admin.users.modals.delete-user-modal');
     }
 }

@@ -75,7 +75,7 @@ class CategoryForm extends ModalComponent
             ->when($this->categoryId, fn($q) => $q->where('id', '!=', $this->categoryId))
             ->get();
 
-        return view('admin.livewire.blog.modals.category-form', [
+        return view('livewire.admin.blog.modals.category-form', [
             'parentCategories' => $parentCategories,
         ]);
     }

@@ -71,6 +71,6 @@ class BanUserModal extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.users.modals.ban-user-modal');
+        return view('livewire.admin.users.modals.ban-user-modal');
     }
 }

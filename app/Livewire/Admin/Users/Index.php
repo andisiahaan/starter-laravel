@@ -332,7 +332,7 @@ class Index extends Component
     {
         $users = $this->getUsersQuery()->paginate(10);
 
-        return view('admin.livewire.users.index', [
+        return view('livewire.admin.users.index', [
             'users' => $users,
             'roles' => Role::all(),
             'isSuperAdmin' => Auth::user()->isSuperAdmin(),

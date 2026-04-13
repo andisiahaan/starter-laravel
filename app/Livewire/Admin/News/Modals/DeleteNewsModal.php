@@ -37,6 +37,6 @@ class DeleteNewsModal extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.news.modals.delete-news-modal');
+        return view('livewire.admin.news.modals.delete-news-modal');
     }
 }

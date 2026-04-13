@@ -160,7 +160,7 @@ class CreateEditUserModal extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.users.modals.create-edit-user-modal', [
+        return view('livewire.admin.users.modals.create-edit-user-modal', [
             'roles' => $this->getAssignableRoles(),
         ]);
     }

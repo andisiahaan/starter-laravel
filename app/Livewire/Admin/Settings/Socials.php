@@ -75,7 +75,7 @@ class Socials extends Component
 
     public function render()
     {
-        return view('admin.livewire.settings.socials', [
+        return view('livewire.admin.settings.socials', [
             'socialLabels' => $this->getSocialLabels(),
         ]);
     }

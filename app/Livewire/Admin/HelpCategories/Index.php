@@ -56,7 +56,7 @@ class Index extends Component
             ->orderBy('order_column')
             ->paginate(15);
 
-        return view('admin.livewire.help-categories.index', [
+        return view('livewire.admin.help-categories.index', [
             'categories' => $categories,
         ])->layout('admin.layouts.app', [
             'title' => __('help.admin.categories.title'),

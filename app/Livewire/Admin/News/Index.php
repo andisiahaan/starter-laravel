@@ -43,7 +43,7 @@ class Index extends Component
             ->orderByDesc('created_at')
             ->paginate(10);
 
-        return view('admin.livewire.news.index', [
+        return view('livewire.admin.news.index', [
             'newsList' => $news,
             'types' => News::types(),
         ])->layout('admin.layouts.app', ['title' => 'Manage News']);

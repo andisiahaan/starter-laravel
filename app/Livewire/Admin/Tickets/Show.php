@@ -91,7 +91,7 @@ class Show extends Component
 
     public function render()
     {
-        return view('admin.livewire.tickets.show', [
+        return view('livewire.admin.tickets.show', [
             'statuses' => Ticket::statuses(),
             'priorities' => Ticket::priorities(),
         ])->layout('admin.layouts.app', ['title' => 'Ticket: ' . $this->ticket->ticket_number]);

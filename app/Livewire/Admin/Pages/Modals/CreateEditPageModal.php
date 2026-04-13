@@ -77,6 +77,6 @@ class CreateEditPageModal extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.pages.modals.create-edit-page-modal');
+        return view('livewire.admin.pages.modals.create-edit-page-modal');
     }
 }

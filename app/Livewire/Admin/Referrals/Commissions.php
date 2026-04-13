@@ -50,7 +50,7 @@ class Commissions extends Component
             'approved' => ReferralCommission::approved()->sum('amount'),
         ];
 
-        return view('admin.livewire.referrals.commissions', [
+        return view('livewire.admin.referrals.commissions', [
             'commissions' => $commissions,
             'stats' => $stats,
             'statuses' => CommissionStatus::cases(),

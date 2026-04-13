@@ -63,7 +63,7 @@ class Index extends Component
 
         $categories = HelpCategory::active()->ordered()->get();
 
-        return view('admin.livewire.help-articles.index', [
+        return view('livewire.admin.help-articles.index', [
             'articles' => $articles,
             'categories' => $categories,
         ])->layout('admin.layouts.app', [

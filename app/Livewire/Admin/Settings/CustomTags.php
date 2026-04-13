@@ -75,7 +75,7 @@ class CustomTags extends Component
 
     public function render()
     {
-        return view('admin.livewire.settings.custom-tags', [
+        return view('livewire.admin.settings.custom-tags', [
             'layouts' => $this->getLayoutDescriptions(),
         ]);
     }

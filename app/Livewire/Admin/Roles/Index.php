@@ -36,7 +36,7 @@ class Index extends Component
             ->orderBy('name')
             ->paginate(10);
 
-        return view('admin.livewire.roles.index', [
+        return view('livewire.admin.roles.index', [
             'roles' => $roles,
         ])->layout('admin.layouts.app', ['title' => 'Manage Roles']);
     }

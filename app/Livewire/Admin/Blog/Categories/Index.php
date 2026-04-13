@@ -48,7 +48,7 @@ class Index extends Component
             ->orderBy('order')
             ->paginate(15);
 
-        return view('admin.livewire.blog.categories.index', [
+        return view('livewire.admin.blog.categories.index', [
             'categories' => $categories,
         ])->layout('admin.layouts.app')->title(__('blog.categories.title'));
     }

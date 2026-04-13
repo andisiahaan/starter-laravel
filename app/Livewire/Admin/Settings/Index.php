@@ -25,7 +25,7 @@ class Index extends Component
 
     public function render()
     {
-        return view('admin.livewire.settings.index')
+        return view('livewire.admin.settings.index')
             ->layout('admin.layouts.app', ['title' => 'Settings']);
     }
 }

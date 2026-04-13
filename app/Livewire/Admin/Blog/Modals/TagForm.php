@@ -59,6 +59,6 @@ class TagForm extends ModalComponent
 
     public function render()
     {
-        return view('admin.livewire.blog.modals.tag-form');
+        return view('livewire.admin.blog.modals.tag-form');
     }
 }
